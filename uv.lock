@@ -275,7 +275,7 @@ requires-dist = [
     { name = "prometheus-client", specifier = "==0.26.0" },
     { name = "pydantic", specifier = "==2.13.4" },
     { name = "pydantic-settings", specifier = "==2.15.0" },
-    { name = "python-gitlab", specifier = "==8.5.0" },
+    { name = "python-gitlab", specifier = "==9.0.0" },
     { name = "uvicorn", specifier = "==0.52.1" },
 ]
 
@@ -640,15 +640,15 @@ wheels = [
 
 [[package]]
 name = "python-gitlab"
-version = "8.5.0"
+version = "9.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "requests" },
     { name = "requests-toolbelt" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/26/55/8050293b360a29218a15892c2b936e286a69fd4f5d2cf54c7cbe19d34b47/python_gitlab-8.5.0.tar.gz", hash = "sha256:628529ec4ce1f9a7ba2c145b2cf5e4eeca3015418e504b2e6fba70171b6b1b59", size = 411497, upload-time = "2026-07-28T02:04:30.015Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/58/de/830a85a101f582af0034ce88eacab350f2d33a7cde0f3daafed8fae27424/python_gitlab-9.0.0.tar.gz", hash = "sha256:8ab69bcdaae17adb04cb3b9574e5ec6a527ede379d84e1c4794cf3374caeddc6", size = 423455, upload-time = "2026-11-28T06:00:37.215Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/93/3d/fb547ed2ac318132517e001b74b09d1f17d2c2c681cad1e32a8b84139867/python_gitlab-8.5.0-py3-none-any.whl", hash = "sha256:94228973c54f09eccd30f5160eca91200adc31d6ed0c894221a3865b90f96426", size = 148234, upload-time = "2026-07-28T02:04:28.454Z" },
+    { url = "https://files.pythonhosted.org/packages/91/79/851eba642e3db411c05c72e8d8e7cefbc4bd78174b1ec667b8c5b31172ad/python_gitlab-9.0.0-py3-none-any.whl", hash = "sha256:836872e0ec9aabb084420698fc37a122e76a0b9db27b086f12ddb921aa9099fa", size = 159676, upload-time = "2026-11-28T06:00:35.598Z" },
 ]
 
 [[package]]
