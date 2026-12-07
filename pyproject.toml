@@ -7,7 +7,7 @@ license = { text = "Apache 2.0" }
 requires-python = "~= 3.14.0"
 dependencies = [
     "fastapi==0.141.1",
-    "python-gitlab==8.5.0",
+    "python-gitlab==9.0.1",
     "pydantic==2.13.4",
     "pydantic-settings==2.15.0",
     "prometheus-client==0.26.0",
